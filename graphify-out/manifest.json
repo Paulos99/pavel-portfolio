@@ -1,0 +1,15 @@
+{
+  "css/styles.css": {
+    "mtime": 1795947695.535024,
+    "seen": 1795948103.7198954,
+    "ast_hash": "4c11ff90fc7be6ef530b918b6673013c",
+    "semantic_hash": "4c11ff90fc7be6ef530b918b6673013c",
+    "ast_empty": true
+  },
+  "js/main.js": {
+    "mtime": 1795947695.535024,
+    "seen": 1795948103.7199008,
+    "ast_hash": "7a701a42390d9d3587b35b79a9f07df4",
+    "semantic_hash": "7a701a42390d9d3587b35b79a9f07df4"
+  }
+}
