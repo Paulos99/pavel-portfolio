@@ -1,0 +1,15 @@
+# Служебное. В граф попадает код сайта: css/, js/.
+# index.html при --code-only идёт как документ и в граф не попадает.
+# _config.yml это исключение Jekyll, не код страницы.
+graphify-out/
+.specify/
+.cursor/
+specs/
+_config.yml
+assets/
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.gif
+*.svg

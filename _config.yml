@@ -1,0 +1,8 @@
+# GitHub Pages публикует корень ветки main через Jekyll: файла .nojekyll нет.
+# Служебные пути не входят в сайт. В них markdown и HTML со скобками Liquid,
+# из-за которых сборка Pages падает целиком, вместе с index.html.
+# theme и title намеренно не заданы: выдача страницы остаётся как была.
+exclude:
+  - specs
+  - graphify-out
+  - AGENTS.md
